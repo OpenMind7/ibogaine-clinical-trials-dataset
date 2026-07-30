@@ -1,0 +1,125 @@
+{
+  "source": "ClinicalTrials.gov API v2 (query.term=ibogaine)",
+  "retrieved": "2026-07-30",
+  "count": 9,
+  "studies": [
+    {
+      "nctId": "NCT04003948",
+      "title": "Preliminary Efficacy and Safety of Ibogaine in the Treatment of Methadone Detoxification",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Drug Dependence",
+        "Drug Use Disorders",
+        "Opioid Dependence"
+      ],
+      "leadSponsor": "International Center for Ethnobotanical Education, Research, and Service",
+      "startDate": "2020-10-28",
+      "url": "https://clinicaltrials.gov/study/NCT04003948"
+    },
+    {
+      "nctId": "NCT05516823",
+      "title": "Personality and Drug Use",
+      "status": "UNKNOWN",
+      "phase": "N/A",
+      "conditions": [
+        "No Conditions Study Focus on Substance Use and Personality"
+      ],
+      "leadSponsor": "Psychedelic Data Society",
+      "startDate": "2022-11",
+      "url": "https://clinicaltrials.gov/study/NCT05516823"
+    },
+    {
+      "nctId": "NCT03380728",
+      "title": "Ibogaine in the Treatment of Alcoholism: an Open-label Escalating-dose Trial",
+      "status": "COMPLETED",
+      "phase": "PHASE2",
+      "conditions": [
+        "Alcoholism"
+      ],
+      "leadSponsor": "University of Sao Paulo",
+      "startDate": "2022-10-30",
+      "url": "https://clinicaltrials.gov/study/NCT03380728"
+    },
+    {
+      "nctId": "NCT05029401",
+      "title": "A Study of Oral Ibogaine in Opioid Withdrawal",
+      "status": "COMPLETED",
+      "phase": "PHASE1/PHASE2",
+      "conditions": [
+        "Opiate Withdrawal Syndrome"
+      ],
+      "leadSponsor": "atai Therapeutics, Inc.",
+      "startDate": "2021-04-01",
+      "url": "https://clinicaltrials.gov/study/NCT05029401"
+    },
+    {
+      "nctId": "NCT07717866",
+      "title": "Trifecta Research Study",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "N/A",
+      "conditions": [
+        "PTSD - Post Traumatic Stress Disorder",
+        "Cognitive Dysfunction",
+        "Brain Injury",
+        "Depression - Major Depressive Disorder",
+        "Suicidal Ideation"
+      ],
+      "leadSponsor": "Axial Therapeutic Research",
+      "startDate": "2022-08-01",
+      "url": "https://clinicaltrials.gov/study/NCT07717866"
+    },
+    {
+      "nctId": "NCT04313712",
+      "title": "Pre-post Evaluation of the Safety and Efficacy of Ibogaine-Magnesium Therapy in Veterans With Repeated Blast Exposure",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "N/A",
+      "conditions": [
+        "Blast or Combat Exposure",
+        "Head Injury Trauma"
+      ],
+      "leadSponsor": "Stanford University",
+      "startDate": "2021-11-15",
+      "url": "https://clinicaltrials.gov/study/NCT04313712"
+    },
+    {
+      "nctId": "NCT07226570",
+      "title": "Mapping Ibogaine Neural Dynamics in Opioid Use Disorder",
+      "status": "RECRUITING",
+      "phase": "N/A",
+      "conditions": [
+        "Opioid Use Disorder (OUD)"
+      ],
+      "leadSponsor": "University of California, Irvine",
+      "startDate": "2025-09-08",
+      "url": "https://clinicaltrials.gov/study/NCT07226570"
+    },
+    {
+      "nctId": "NCT05180149",
+      "title": "Personality and Drug Use (PDU)",
+      "status": "WITHDRAWN",
+      "phase": "N/A",
+      "conditions": [
+        "Personality"
+      ],
+      "leadSponsor": "Quantified Citizen Technologies Inc.",
+      "startDate": "2022-04",
+      "url": "https://clinicaltrials.gov/study/NCT05180149"
+    },
+    {
+      "nctId": "NCT06810765",
+      "title": "Trifecta Research Study",
+      "status": "WITHDRAWN",
+      "phase": "PHASE2",
+      "conditions": [
+        "PTSD - Post Traumatic Stress Disorder",
+        "Cognitive Dysfunction",
+        "Brain Trauma",
+        "Brain Injuries"
+      ],
+      "leadSponsor": "Johns Hopkins University",
+      "startDate": "2025-09",
+      "url": "https://clinicaltrials.gov/study/NCT06810765"
+    }
+  ]
+}
